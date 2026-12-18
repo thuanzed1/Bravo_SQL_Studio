@@ -1,13 +1,13 @@
 # BRAVO SQL Studio
 
-Trợ lý AI hỗ trợ viết, tối ưu và chuyển đổi mã T-SQL (và PostgreSQL) theo quy tắc nghiệp vụ của ERP BRAVO. Ứng dụng truy hồi lược đồ bằng ChromaDB và FAISS, sinh SQL bằng mô hình AI, kiểm tra an toàn rồi chạy thử trên cơ sở dữ liệu mẫu 81 bảng.
+Trợ lý AI hỗ trợ viết, tối ưu và chuyển đổi mã T-SQL (và PostgreSQL) theo quy tắc nghiệp vụ tùy chỉnh. Ứng dụng truy hồi lược đồ bằng ChromaDB và FAISS, sinh SQL bằng mô hình AI, kiểm tra an toàn rồi chạy thử trên cơ sở dữ liệu mẫu 81 bảng.
 
 ## Công nghệ sử dụng
 
 - **Giao diện**: React 19, TypeScript, Tailwind CSS v4, Vite, KaTeX, Lucide Icons
 - **Máy chủ**: Node.js, Express 5, xác thực JWT (cookie HttpOnly), cổng gọi mô hình AI (Claude, Gemini, OpenAI, Ollama hoặc chế độ offline)
 - **Dịch vụ Python**: FastAPI, ChromaDB, FAISS (truy hồi lược đồ) và so sánh hiệu năng trên SQL Server
-- **Cơ sở dữ liệu**: 81 bảng theo mô hình BRAVO ERP, dữ liệu tổng hợp (file còn chứa thêm 6 bảng kho cũ, giao diện không hiển thị). Chạy bằng file SQLite `database/Bravo10R2_Demo.db` (mặc định, không cần cài gì) hoặc trên SQL Server với CSDL `Bravo10R2_Demo_SQL`
+- **Cơ sở dữ liệu**: Demo
 - **Kiểm tra mã nguồn**: Oxlint, TypeScript Compiler (`tsc`)
 
 ## Yêu cầu
@@ -134,7 +134,7 @@ Mặc định ứng dụng dùng file SQLite nên không cần phần này. Đ�
 │   └── hashPassword.js              Sinh bcrypt hash
 └── src/                   Giao diện React
     ├── components/        Thành phần giao diện (CommandBar, ConversationArea, SqlBlock, Sidebar...)
-    ├── data/              Kho quy tắc BRAVO (knowledgeBase.ts), lược đồ mẫu, tài liệu quy tắc (sqlStyleGuide.ts)
+    ├── data/              Kho quy tắc code (knowledgeBase.ts), lược đồ mẫu, tài liệu quy tắc (sqlStyleGuide.ts)
     ├── services/          Gọi AI, gọi máy chủ, định dạng SQL, chèn mã vào tệp
     ├── utils/             Hàm tiện ích (tách SQL, tô màu cú pháp)
     ├── App.tsx            Thành phần chính
