@@ -1,0 +1,4 @@
+# Tệp .bat phải giữ xuống dòng kiểu Windows (CRLF) để cmd.exe chạy đúng, kể cả khi tải ZIP hoặc clone trên máy khác.
+*.bat text eol=crlf
+# CSDL SQLite là tệp nhị phân: không chuyển đổi xuống dòng.
+*.db binary

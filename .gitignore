@@ -1,0 +1,50 @@
+# ===== Thư viện và kết quả build =====
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# ===== Cấu hình và bí mật: KHÔNG đưa lên git =====
+.env
+.env.*
+!.env.example
+# Khóa API do máy chủ lưu khi nhập trong giao diện; khóa ký phiên đăng nhập tự sinh khi chạy
+server/.ai_keys.json
+server/.auth_secret
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# ===== Chỉ mục vector ChromaDB/FAISS: tự dựng lại khi khởi động =====
+rag_store/
+
+# ===== Nhật ký, bản sao lưu, tệp tạm =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.bak
+*.tmp
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# ===== Công cụ và hệ điều hành =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
