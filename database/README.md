@@ -27,7 +27,7 @@ Báo cáo kho và bán hàng dùng các bảng BRAVO sẵn có:
 - Vài chứng từ demo có sẵn có tổng tiền ở đầu phiếu không khớp tổng dòng chi tiết, nên báo cáo tính trên bảng chi tiết.
 - Sáu bảng phân hệ kho cũ (`DMVT`, `DMKho`, `DMDT`, `Ton_Dau`, `CT`, `CTCT`) vẫn còn trong hai cơ sở dữ liệu làm nguồn nạp và đối chiếu, nhưng sản phẩm không hiển thị và không truy hồi tới chúng.
 
-## 2. Dựng `Bravo10R2_Demo_SQL` (SQL Server)
+## 2. `Bravo10R2_Demo_SQL` (SQL Server)
 
 Cần SQL Server cục bộ (Express, Developer hoặc Enterprise) và `sqlcmd` (hoặc SSMS). Script tự tạo CSDL `Bravo10R2_Demo_SQL` nếu chưa có. Chạy trong thư mục gốc của dự án:
 
@@ -48,6 +48,3 @@ sqlcmd -S localhost -E -C -f 65001 -i database\Bravo10R2_Demo_SQL.sql
 - Câu lệnh người dùng chạy không ghi vào file: các bảng tạm `#X` được tạo dạng `TEMP`. Ngoại lệ duy nhất: lần chạy đầu, backend thêm bảng `app_users` (tài khoản đăng nhập) vào file này.
 - File được sinh từ CSDL SQL Server bằng script đồng bộ của bộ công cụ đánh giá thực nghiệm, không nằm trong kho mã này.
 
-## 4. `Quan_Ly_Kho_Hang.sql`
-
-Script gốc của cơ sở dữ liệu 6 bảng kho. Không còn dùng làm cơ sở dữ liệu chạy của sản phẩm; giữ làm nguồn đối chiếu.
