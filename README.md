@@ -101,7 +101,7 @@ Mặc định ứng dụng dùng file SQLite nên không cần phần này. Đ�
 ## Cấu trúc thư mục
 
 ```text
-├── Start-App.bat          Chạy một lần bấm trên Windows
+├── Start-App.bat          Bấm khởi chạy trên Windows
 ├── package.json           Khai báo gói và các lệnh npm
 ├── vite.config.ts         Cấu hình Vite, proxy /api tới máy chủ (cổng 5000)
 ├── .env.example           Mẫu cấu hình, sao chép thành .env
